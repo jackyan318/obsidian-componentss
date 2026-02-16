@@ -1,0 +1,404 @@
+/* Dashboard Widgets Styles - Part 2 */
+
+/* ============================================
+   Gallery Widget
+   ============================================ */
+.widget-gallery {
+    padding: 4px;
+}
+
+.widget-gallery__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.widget-gallery__title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.widget-gallery__controls {
+    display: flex;
+    gap: 8px;
+}
+
+.widget-gallery__grid {
+    display: flex;
+    gap: var(--gallery-gap, 8px);
+}
+
+.widget-gallery__column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gallery-gap, 8px);
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item__image {
+    width: 100%;
+    background: var(--background-secondary);
+}
+
+.gallery-item__image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.gallery-item__overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.gallery-item:hover .gallery-item__overlay {
+    opacity: 1;
+}
+
+.gallery-item__date,
+.gallery-item__filename {
+    color: white;
+    font-size: 11px;
+}
+
+.gallery-item__filename {
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.widget-gallery__empty {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: var(--text-muted);
+}
+
+.widget-gallery__empty-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.widget-gallery__load-more {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.widget-gallery__load-more:hover {
+    background: var(--background-secondary-alt);
+    color: var(--text-normal);
+}
+
+/* ============================================
+   Weather Widget
+   ============================================ */
+.widget-weather {
+    padding: 8px;
+}
+
+.widget-weather__main {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.widget-weather__icon {
+    font-size: 48px;
+    line-height: 1;
+}
+
+.widget-weather__temp-container {
+    flex: 1;
+}
+
+.widget-weather__temp {
+    font-size: 32px;
+    font-weight: 300;
+    color: var(--text-normal);
+}
+
+.widget-weather__condition {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.widget-weather__location {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.widget-weather__details {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.widget-weather__detail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.widget-weather__detail .detail-icon {
+    font-size: 16px;
+}
+
+.widget-weather__detail .detail-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-normal);
+}
+
+.widget-weather__detail .detail-label {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.widget-weather__forecast {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.widget-weather__forecast-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.forecast-day-name {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.forecast-day-icon {
+    font-size: 20px;
+}
+
+.forecast-day-temps {
+    font-size: 11px;
+    color: var(--text-normal);
+}
+
+/* ============================================
+   Quote Widget
+   ============================================ */
+.widget-quote {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+}
+
+.widget-quote__icon {
+    font-size: 48px;
+    color: var(--text-accent);
+    opacity: 0.3;
+    line-height: 1;
+    margin-bottom: -20px;
+}
+
+.widget-quote__text {
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--text-normal);
+    margin: 0;
+    flex: 1;
+}
+
+.widget-quote__author {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 12px;
+    text-align: right;
+}
+
+.widget-quote__refresh {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: var(--text-muted);
+    padding: 4px;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.widget-quote__refresh:hover {
+    color: var(--text-normal);
+    background: var(--background-secondary);
+}
+
+/* ============================================
+   Progress Widget
+   ============================================ */
+.widget-progress {
+    padding: 8px;
+}
+
+.widget-progress__title {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-normal);
+    margin-bottom: 12px;
+}
+
+.widget-progress__container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.widget-progress__track {
+    flex: 1;
+    height: 8px;
+    background: var(--background-modifier-border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.widget-progress__fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.3s ease, background-color 0.3s;
+}
+
+.widget-progress__percent {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-normal);
+    min-width: 40px;
+    text-align: right;
+}
+
+.widget-progress__value {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 8px;
+    text-align: center;
+}
+
+.widget-progress__description {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 8px;
+    text-align: center;
+}
+
+/* ============================================
+   Image Lightbox
+   ============================================ */
+.gallery-lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+
+.gallery-lightbox__image {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.gallery-lightbox__close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.gallery-lightbox__nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: white;
+    font-size: 24px;
+    padding: 16px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.gallery-lightbox__nav:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.gallery-lightbox__nav--prev {
+    left: 20px;
+}
+
+.gallery-lightbox__nav--next {
+    right: 20px;
+}
+
+.gallery-lightbox__info {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 14px;
+    text-align: center;
+}

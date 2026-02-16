@@ -1,0 +1,516 @@
+/* Dashboard Widgets Styles - Habits & Stats */
+
+/* ============================================
+   Streak Calendar Widget
+   ============================================ */
+.widget-streak-calendar {
+    padding: 4px;
+}
+
+.widget-streak-calendar__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.widget-streak-calendar__title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.widget-streak-calendar__nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.streak-nav-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.streak-nav-btn:hover {
+    color: var(--text-normal);
+}
+
+.streak-month-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-normal);
+}
+
+.widget-streak-calendar__grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+}
+
+.streak-weekday {
+    font-size: 10px;
+    color: var(--text-muted);
+    text-align: center;
+    padding: 4px 0;
+}
+
+.streak-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.streak-day:hover {
+    transform: scale(1.1);
+}
+
+.streak-day--empty {
+    background: transparent;
+}
+
+.streak-day--level-0 {
+    background: var(--background-secondary);
+    color: var(--text-muted);
+}
+
+.streak-day--level-1 {
+    background: rgba(124, 58, 237, 0.2);
+    color: var(--text-normal);
+}
+
+.streak-day--level-2 {
+    background: rgba(124, 58, 237, 0.4);
+    color: white;
+}
+
+.streak-day--level-3 {
+    background: rgba(124, 58, 237, 0.6);
+    color: white;
+}
+
+.streak-day--level-4 {
+    background: var(--interactive-accent);
+    color: white;
+    font-weight: 600;
+}
+
+.streak-day__num {
+    line-height: 1;
+}
+
+.widget-streak-calendar__legend {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    margin-top: 12px;
+}
+
+.streak-legend-item {
+    width: 14px;
+    height: 14px;
+    border-radius: 2px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+}
+
+.widget-streak-calendar__stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.streak-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.streak-stat__icon {
+    font-size: 16px;
+}
+
+.streak-stat__value {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-normal);
+}
+
+.streak-stat__label {
+    font-size: 10px;
+    color: var(--text-muted);
+}
+
+/* ============================================
+   Weekly Stats Widget
+   ============================================ */
+.widget-weekly-stats {
+    padding: 4px;
+}
+
+.widget-weekly-stats__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.widget-weekly-stats__title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.widget-weekly-stats__range {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.widget-weekly-stats__chart {
+    display: flex;
+    gap: 8px;
+    height: 100px;
+}
+
+.weekly-stats__y-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 9px;
+    color: var(--text-muted);
+    padding: 4px 0;
+}
+
+.weekly-stats__bars {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    padding-bottom: 20px;
+    position: relative;
+}
+
+.weekly-stats__bar-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+
+.weekly-stats__bar {
+    flex: 1;
+    width: 100%;
+    background: var(--background-modifier-border);
+    border-radius: 3px 3px 0 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.weekly-stats__bar-fill {
+    width: 100%;
+    border-radius: 3px 3px 0 0;
+    transition: height 0.3s ease;
+    min-height: 2px;
+}
+
+.weekly-stats__day-label {
+    position: absolute;
+    bottom: 0;
+    font-size: 10px;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.widget-weekly-stats__summary {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.weekly-stats__summary-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.summary-value {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.summary-label {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.widget-weekly-stats__trend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.trend--up {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10B981;
+}
+
+.trend--down {
+    background: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+}
+
+.trend--stable {
+    background: var(--background-secondary);
+    color: var(--text-muted);
+}
+
+/* ============================================
+   Dashboard Manager Modal
+   ============================================ */
+.dashboard-manager-modal {
+    padding: 20px;
+}
+
+.dashboard-manager-modal h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.dashboard-manager-list {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.dashboard-manager-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    background: var(--background-secondary);
+}
+
+.dashboard-manager-item.is-active {
+    border: 1px solid var(--interactive-accent);
+}
+
+.dashboard-item-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-item-icon {
+    font-size: 18px;
+}
+
+.dashboard-item-name {
+    font-weight: 500;
+}
+
+.dashboard-item-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+    background: var(--interactive-accent);
+    color: white;
+    border-radius: 4px;
+}
+
+.dashboard-item-actions {
+    display: flex;
+    gap: 4px;
+}
+
+.dashboard-item-actions button {
+    background: none;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.dashboard-item-actions button:hover {
+    background: var(--background-modifier-border);
+}
+
+.dashboard-manager-add {
+    padding: 16px;
+    background: var(--background-secondary);
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.dashboard-manager-actions {
+    margin-bottom: 16px;
+}
+
+.dashboard-manager-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.dashboard-manager-footer button {
+    padding: 8px 20px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    background: var(--background-primary);
+    cursor: pointer;
+}
+
+/* ============================================
+   Mobile Responsive
+   ============================================ */
+@media (max-width: 768px) {
+    .widget-streak-calendar__grid {
+        gap: 2px;
+    }
+
+    .streak-day {
+        font-size: 9px;
+    }
+
+    .streak-weekday {
+        font-size: 8px;
+    }
+
+    .widget-weekly-stats__chart {
+        height: 80px;
+    }
+
+    .weekly-stats__y-axis {
+        font-size: 8px;
+    }
+
+    .weekly-stats__day-label {
+        font-size: 8px;
+    }
+
+    .widget-weekly-stats__summary {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .summary-value {
+        font-size: 16px;
+    }
+
+    .widget-gallery__grid {
+        --gallery-columns: 2 !important;
+    }
+
+    .widget-quicklinks__grid--grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .widget-weather__main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .widget-weather__icon {
+        font-size: 40px;
+    }
+
+    .widget-weather__temp {
+        font-size: 28px;
+    }
+
+    .widget-weather__details {
+        justify-content: center;
+    }
+
+    .widget-weather__forecast {
+        flex-wrap: wrap;
+    }
+
+    .widget-clock__time {
+        font-size: 36px;
+    }
+
+    .widget-clock__date {
+        font-size: 12px;
+    }
+
+    .widget-quote__text {
+        font-size: 14px;
+    }
+
+    .dashboard-toolbar {
+        flex-wrap: wrap;
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .dashboard-toolbar-left,
+    .dashboard-toolbar-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .dashboard-canvas-wrapper {
+        padding: 8px;
+    }
+
+    .widget-header {
+        padding: 4px 8px;
+        font-size: 0.8em;
+    }
+
+    .resize-handle {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .widget-gallery__grid {
+        --gallery-columns: 1 !important;
+    }
+
+    .widget-quicklinks__grid--grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .streak-stat {
+        gap: 1px;
+    }
+
+    .streak-stat__value {
+        font-size: 12px;
+    }
+
+    .streak-stat__label {
+        font-size: 9px;
+    }
+}

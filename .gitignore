@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (keep main.js for distribution)
+# *.js.map
+
+# Test build artifacts
+tests/*.js
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plugin runtime data (keep config files)
+# Data files created at runtime
+habits.json
+habit-records.json
+gallery-cache.json
+dashboards.json
+
+# Cache
+.cache/
+*.cache
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+backups/
